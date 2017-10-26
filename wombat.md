@@ -1,0 +1,1 @@
+This is a page devoted to the metasyntactic variable _**wombat**_.
